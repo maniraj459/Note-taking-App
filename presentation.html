@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note Taking App — Project Defense Presentation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+    .slide { display: none; width: 100%; max-w: 960px; min-height: 560px; margin: 0 auto; background: #1e293b; border-radius: 1rem; border: 1px solid #334155; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5); padding: 3rem; }
+    .slide.active { display: flex; flex-direction: column; justify-content: space-between; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6">
+
+  <div class="w-full max-w-5xl">
+
+    <!-- 1. Title -->
+    <div class="slide active">
+      <div>
+        <span class="inline-block px-3 py-1 bg-sky-500/20 text-sky-400 text-sm font-semibold rounded-full mb-4">Project Defense Presentation</span>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4 leading-tight">Note Taking Web Application</h1>
+        <p class="text-xl text-slate-300">A Full-Stack Project Built with the MERN Stack</p>
+      </div>
+      <div class="pt-8 border-t border-slate-700/60 flex justify-between items-end">
+        <div>
+          <p class="text-sm font-semibold text-slate-400">Tech Stack</p>
+          <p class="text-slate-200 text-base font-medium">React.js • Vite • Node.js • Express.js • MongoDB Atlas</p>
+        </div>
+        <div class="text-right text-sm text-slate-400">Slide 1 of 14</div>
+      </div>
+    </div>
+
+    <!-- 2. Introduction -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">1. Introduction</h2>
+        <ul class="space-y-4 text-slate-300 text-base">
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• A full-stack note-taking platform where users can register, log in, and manage personal notes.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Built to practice core concepts of full-stack web development and user session management.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Combines a Node.js/Express backend with a React (Vite) frontend application.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Persists user records and note entries securely in MongoDB Atlas using Mongoose.</li>
+        </ul>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 2 of 14</div>
+    </div>
+
+    <!-- 3. Objectives -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">2. Objectives</h2>
+        <div class="space-y-3 text-slate-300 text-sm">
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg flex items-center"><span class="w-7 h-7 rounded-full bg-sky-500/20 text-sky-400 font-bold flex items-center justify-center mr-3">1</span>Practice building RESTful APIs with Node.js and Express.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg flex items-center"><span class="w-7 h-7 rounded-full bg-sky-500/20 text-sky-400 font-bold flex items-center justify-center mr-3">2</span>Implement session-based user authentication using express-session & connect-mongo.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg flex items-center"><span class="w-7 h-7 rounded-full bg-sky-500/20 text-sky-400 font-bold flex items-center justify-center mr-3">3</span>Perform complete CRUD (Create, Read, Update, Delete) operations with MongoDB Atlas.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg flex items-center"><span class="w-7 h-7 rounded-full bg-sky-500/20 text-sky-400 font-bold flex items-center justify-center mr-3">4</span>Build a React frontend that consumes the backend API seamlessly.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg flex items-center"><span class="w-7 h-7 rounded-full bg-sky-500/20 text-sky-400 font-bold flex items-center justify-center mr-3">5</span>Handle file uploads (note image attachments) with Multer middleware.</div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 3 of 14</div>
+    </div>
+
+    <!-- 4. Tech Stack -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">3. Tech Stack</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 bg-slate-900/60 border border-slate-700/50 rounded-xl">
+            <h3 class="text-lg font-bold text-sky-400 mb-3">🛠️ Backend</h3>
+            <ul class="text-sm text-slate-300 space-y-1.5">
+              <li>• Node.js & Express.js</li>
+              <li>• MongoDB Atlas & Mongoose</li>
+              <li>• express-session & connect-mongo</li>
+              <li>• Bcrypt & Multer</li>
+            </ul>
+          </div>
+          <div class="p-5 bg-slate-900/60 border border-slate-700/50 rounded-xl">
+            <h3 class="text-lg font-bold text-emerald-400 mb-3">💻 Frontend</h3>
+            <ul class="text-sm text-slate-300 space-y-1.5">
+              <li>• React.js & Vite</li>
+              <li>• React Router DOM</li>
+              <li>• Axios & Context API</li>
+              <li>• TailwindCSS & Lucide Icons</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 4 of 14</div>
+    </div>
+
+    <!-- 5. System Architecture -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">4. System Architecture</h2>
+        <ul class="space-y-3 text-slate-300 text-sm">
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Client (React) and Server (Express) are separate applications.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Client runs on port 5173, server runs on port 5000.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Axios sends requests from client to server with credentials enabled (`withCredentials: true`).</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Server uses session cookies (stored in MongoDB via `connect-mongo`) to track logged-in users.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Uploaded files/images are served as static files from the `/uploads` folder.</li>
+        </ul>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 5 of 14</div>
+    </div>
+
+    <!-- 6. Backend Structure -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">5. Backend Structure (`server/`)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">models/</span><br>Mongoose schemas for User & Note collections.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">controllers/</span><br>Business logic for auth & notes management.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">routes/</span><br>Maps REST API endpoints to controllers.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">middleware/</span><br>Auth protection check & file uploads.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">config/</span><br>MongoDB connection & DNS resolver setup.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-sky-400 font-mono">server.js</span><br>Main entry point wiring routes & express server.</div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 6 of 14</div>
+    </div>
+
+    <!-- 7. Frontend Structure -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">6. Frontend Structure (`client/src/`)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-emerald-400 font-mono">api/</span><br>Pre-configured Axios instance.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-emerald-400 font-mono">context/</span><br>AuthContext for global session state.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-emerald-400 font-mono">components/</span><br>Reusable UI pieces (NoteCard, Header, Navbar).</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg"><span class="font-bold text-emerald-400 font-mono">pages/</span><br>Route-level views (Login, Register, Dashboard).</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg col-span-2"><span class="font-bold text-emerald-400 font-mono">App.jsx</span><br>Defines all client-side routes & global layout wrappers.</div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 7 of 14</div>
+    </div>
+
+    <!-- 8. Core Features -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">7. Core Features</h2>
+        <ul class="space-y-2.5 text-slate-300 text-sm">
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• User registration & login with salted bcrypt password hashing.</li>
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Session persistence using cookies & MongoDB session store.</li>
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Create, read, update, and delete (CRUD) note entries.</li>
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Image upload attachment support for notes.</li>
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Author-only permission checks for editing and deleting notes.</li>
+          <li class="p-2.5 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Responsive note grid with title and content search filter.</li>
+        </ul>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 8 of 14</div>
+    </div>
+
+    <!-- 9. Data Models -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">8. Data Models</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 bg-slate-900/60 border border-slate-700/50 rounded-xl">
+            <h3 class="text-lg font-bold text-sky-400 mb-2">👤 User Schema</h3>
+            <ul class="text-xs text-slate-300 font-mono space-y-1">
+              <li>username: String</li>
+              <li>email: String (unique)</li>
+              <li>password: String (hashed)</li>
+              <li>avatar: String</li>
+              <li>timestamps: true</li>
+            </ul>
+          </div>
+          <div class="p-5 bg-slate-900/60 border border-slate-700/50 rounded-xl">
+            <h3 class="text-lg font-bold text-sky-400 mb-2">📝 Note Schema</h3>
+            <ul class="text-xs text-slate-300 font-mono space-y-1">
+              <li>title: String (required)</li>
+              <li>body: String (required)</li>
+              <li>image: String</li>
+              <li>author: ObjectId (ref: User)</li>
+              <li>timestamps: true</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 9 of 14</div>
+    </div>
+
+    <!-- 10. Auth Flow -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">9. Authentication Flow</h2>
+        <ol class="space-y-3 text-slate-300 text-sm">
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">1. User submits registration or login form.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">2. Server checks credentials and hashes/compares passwords with bcrypt.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">3. On success, user data is stored in Express session (`req.session`).</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">4. Session is persisted in MongoDB via `connect-mongo`.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">5. Protected routes check `req.session.user` before allowing access.</li>
+        </ol>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 10 of 14</div>
+    </div>
+
+    <!-- 11. API Routes -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-4">10. API Routes Overview</h2>
+        <div class="overflow-x-auto text-xs">
+          <table class="w-full text-left text-slate-300">
+            <thead class="bg-slate-900 text-sky-400 font-semibold">
+              <tr><th class="p-2">Group</th><th class="p-2">Method</th><th class="p-2">Endpoint</th><th class="p-2">Access</th></tr>
+            </thead>
+            <tbody class="divide-y divide-slate-700/50">
+              <tr><td class="p-2 font-bold">Auth</td><td class="p-2 text-green-400 font-bold">POST</td><td class="p-2 font-mono">/api/auth/register</td><td class="p-2">Public</td></tr>
+              <tr><td class="p-2 font-bold">Auth</td><td class="p-2 text-green-400 font-bold">POST</td><td class="p-2 font-mono">/api/auth/login</td><td class="p-2">Public</td></tr>
+              <tr><td class="p-2 font-bold">Auth</td><td class="p-2 text-green-400 font-bold">POST</td><td class="p-2 font-mono">/api/auth/logout</td><td class="p-2">Protected</td></tr>
+              <tr><td class="p-2 font-bold">Auth</td><td class="p-2 text-blue-400 font-bold">GET</td><td class="p-2 font-mono">/api/auth/me</td><td class="p-2">Protected</td></tr>
+              <tr><td class="p-2 font-bold">Notes</td><td class="p-2 text-blue-400 font-bold">GET</td><td class="p-2 font-mono">/api/notes</td><td class="p-2">Protected</td></tr>
+              <tr><td class="p-2 font-bold">Notes</td><td class="p-2 text-green-400 font-bold">POST</td><td class="p-2 font-mono">/api/notes</td><td class="p-2">Protected</td></tr>
+              <tr><td class="p-2 font-bold">Notes</td><td class="p-2 text-yellow-400 font-bold">PUT</td><td class="p-2 font-mono">/api/notes/:id</td><td class="p-2">Protected</td></tr>
+              <tr><td class="p-2 font-bold">Notes</td><td class="p-2 text-rose-400 font-bold">DELETE</td><td class="p-2 font-mono">/api/notes/:id</td><td class="p-2">Protected</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 11 of 14</div>
+    </div>
+
+    <!-- 12. How to Run -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">11. How to Run the Project</h2>
+        <div class="space-y-3 text-sm text-slate-300">
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">1. Start MongoDB Atlas connection string in <span class="font-mono text-sky-400">server/.env</span>.</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">2. Backend: <span class="font-mono text-sky-400">cd server</span>, <span class="font-mono text-sky-400">npm run dev</span> (port 5000).</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">3. Frontend: <span class="font-mono text-sky-400">cd client</span>, <span class="font-mono text-sky-400">npm run dev</span> (port 5173).</div>
+          <div class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">4. Open <span class="font-mono text-sky-400">http://localhost:5173</span> in the browser.</div>
+        </div>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 12 of 14</div>
+    </div>
+
+    <!-- 13. Challenges & Learnings -->
+    <div class="slide">
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">12. Challenges & Learnings</h2>
+        <ul class="space-y-3 text-sm text-slate-300">
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Understanding session-based authentication vs token-based authentication.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Handling file uploads correctly with Multer and static directory serving.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Managing global auth state in React with Context API.</li>
+          <li class="p-3 bg-slate-900/60 border border-slate-700/50 rounded-lg">• Connecting frontend and backend across different ports (CORS, credentials, DNS SRV resolution).</li>
+        </ul>
+      </div>
+      <div class="pt-4 text-right text-sm text-slate-400">Slide 13 of 14</div>
+    </div>
+
+    <!-- 14. Conclusion -->
+    <div class="slide text-center justify-center space-y-6">
+      <h2 class="text-3xl font-extrabold text-white">13. Conclusion</h2>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">This project demonstrates a complete, simple full-stack workflow: from database models to a working user interface. It covers the fundamentals every developer should practice: authentication, CRUD, file uploads, and client-server communication.</p>
+      <p class="text-4xl font-extrabold text-sky-400 pt-4">Thank You!</p>
+      <div class="text-right text-sm text-slate-400 w-full pt-4">Slide 14 of 14</div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="flex justify-between items-center mt-6 px-2">
+      <button id="prevBtn" onclick="changeSlide(-1)" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold rounded-lg border border-slate-600 transition disabled:opacity-50">← Previous</button>
+      <div id="slideCounter" class="text-sm font-medium text-slate-400">Slide 1 of 14</div>
+      <button id="nextBtn" onclick="changeSlide(1)" class="px-5 py-2.5 bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold rounded-lg transition">Next →</button>
+    </div>
+
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const slideCounter = document.getElementById('slideCounter');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    function updateSlides() {
+      slides.forEach((slide, idx) => {
+        if (idx === currentSlide) {
+          slide.classList.add('active');
+        } else {
+          slide.classList.remove('active');
+        }
+      });
+      slideCounter.innerText = `Slide ${currentSlide + 1} of ${slides.length}`;
+      prevBtn.disabled = currentSlide === 0;
+      nextBtn.disabled = currentSlide === slides.length - 1;
+    }
+
+    function changeSlide(direction) {
+      currentSlide += direction;
+      if (currentSlide < 0) currentSlide = 0;
+      if (currentSlide >= slides.length) currentSlide = slides.length - 1;
+      updateSlides();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+
+    updateSlides();
+  </script>
+</body>
+</html>

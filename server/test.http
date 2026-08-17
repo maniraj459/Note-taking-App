@@ -1,0 +1,41 @@
+### Server Health Check
+GET http://localhost:5000/api/health
+
+### 1. Register User
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane@example.com",
+  "password": "secretpassword123"
+}
+
+### 2. Login User
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "jane@example.com",
+  "password": "secretpassword123"
+}
+
+### 3. Get Current User Session
+GET http://localhost:5000/api/auth/me
+
+### 4. Create New Note
+POST http://localhost:5000/api/notes
+Content-Type: application/json
+
+{
+  "title": "Meeting Notes with Product Team",
+  "content": "Discussed Q3 roadmap, user authentication features, and responsive UI designs.",
+  "tags": ["work", "meeting", "roadmap"],
+  "pinned": true
+}
+
+### 5. Get All Notes
+GET http://localhost:5000/api/notes
+
+### 6. Logout User
+POST http://localhost:5000/api/auth/logout
